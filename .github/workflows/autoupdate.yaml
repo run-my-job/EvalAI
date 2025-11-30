@@ -1,13 +1,9 @@
 name: autoupdate
-on:
-  # Triggers if commits are pushed to master branch
-  push:
-    branches:
-      - master
+on: push
 jobs:
   autoupdate:
     name: autoupdate
-    runs-on: ubuntu-22.04
+    runs-on: puzl-ubuntu-22.04
     steps:
       - uses: docker://chinthakagodawita/autoupdate-action:v1
         env:
